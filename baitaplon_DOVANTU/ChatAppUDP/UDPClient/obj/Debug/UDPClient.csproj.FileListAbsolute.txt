@@ -1,0 +1,9 @@
+C:\Users\vtson\Downloads\baitaplon_DOVANTU\ChatAppUDP\UDPClient\bin\Debug\UDPClient.exe.config
+C:\Users\vtson\Downloads\baitaplon_DOVANTU\ChatAppUDP\UDPClient\bin\Debug\UDPClient.exe
+C:\Users\vtson\Downloads\baitaplon_DOVANTU\ChatAppUDP\UDPClient\bin\Debug\UDPClient.pdb
+C:\Users\vtson\Downloads\baitaplon_DOVANTU\ChatAppUDP\UDPClient\obj\Debug\UDPClient.csproj.AssemblyReference.cache
+C:\Users\vtson\Downloads\baitaplon_DOVANTU\ChatAppUDP\UDPClient\obj\Debug\UDPClient.Properties.Resources.resources
+C:\Users\vtson\Downloads\baitaplon_DOVANTU\ChatAppUDP\UDPClient\obj\Debug\UDPClient.csproj.GenerateResource.cache
+C:\Users\vtson\Downloads\baitaplon_DOVANTU\ChatAppUDP\UDPClient\obj\Debug\UDPClient.csproj.CoreCompileInputs.cache
+C:\Users\vtson\Downloads\baitaplon_DOVANTU\ChatAppUDP\UDPClient\obj\Debug\UDPClient.exe
+C:\Users\vtson\Downloads\baitaplon_DOVANTU\ChatAppUDP\UDPClient\obj\Debug\UDPClient.pdb

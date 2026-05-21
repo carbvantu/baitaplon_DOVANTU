@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="UDPServer/UDPServer.csproj" Id="4720e7b5-f06c-4771-8690-e95a012bef7c" />
+  <Project Path="UDPClient/UDPClient.csproj" Id="6b31b119-f7f3-4a97-a5ba-d60358e7f193" />
+</Solution>
